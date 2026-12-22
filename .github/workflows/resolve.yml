@@ -61,8 +61,12 @@ jobs:
 
       - name: Clean up
         run: |
-          find . -maxdepth 1 ! -name 'output' ! -name '.' ! -name '.git' -exec rm -rf {} +
-          mv output/* .
+          git fetch origin rule_set:refs/remotes/origin/rule_set 2>/dev/null || true
+          git checkout origin/rule_set -- 'adblock_adguard*' 2>/dev/null || true
+          find . -maxdepth 1 ! -name 'output' ! -name '.' ! -name '.git' ! -name 'adblock_adguard*' -exec rm -rf {} +
+          if [ -d output ] && [ "$(ls -A output)" ]; then
+            mv -f output/* .
+          fi
           rm -rf output
 
       - name: Get current time
