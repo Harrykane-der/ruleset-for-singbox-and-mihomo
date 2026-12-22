@@ -63,8 +63,8 @@
       behavior: domain
     Harrykane-der_adblock_domain:
       type: http
-      url: https://raw.githubusercontent.com/Harrykane-der/AdRules/refs/heads/main/adrules_domainset.txt
-      format: text
+      url: https://github.com/Harrykane-der/adblocks/raw/refs/heads/master/anti-ad-clash.yaml
+      format: yaml
       behavior: domain
     QuixoticHeart_adrules_domain:
       type: http
