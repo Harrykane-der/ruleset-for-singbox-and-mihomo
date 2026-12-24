@@ -2,7 +2,7 @@ name: rules merger
 
 on:
   schedule:
-    - cron: '0 */4 * * *'
+    - cron: '0 */6 * * *'
   workflow_dispatch:
 
 # 防止定时任务和手动任务并发修改同一分支
