@@ -1,5 +1,4 @@
 payload:
-  - DOMAIN,'*.elb.*.amazonaws.com'
   - DOMAIN,firebaselogging-pa.googleapis.com
   - DOMAIN-REGEX,^[a-zA-Z0-9-]+\.elb\.[a-zA-Z0-9.-]+\.amazonaws\.com$
   - DOMAIN-SUFFIX,cloudfront.net
