@@ -667,7 +667,7 @@
       behavior: classical
     game_domain.yaml:
       type: http
-      url: https://github.com/Harrykane-der/ruleset-for-singbox-and-mihomo/raw/refs/heads/master/my_rules/game_domain.txt
+      url: https://github.com/Harrykane-der/ruleset-for-singbox-and-mihomo/raw/refs/heads/master/my_rules/game_domain.yaml
       format: yaml
       behavior: domain
 
