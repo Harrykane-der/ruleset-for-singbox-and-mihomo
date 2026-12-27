@@ -660,11 +660,16 @@
   format: mrs
   behavior: domain
   upstream: &game_domain_upstream
-    game_domain:
+    game_domain.txt:
       type: http
-      url: https://github.com/Harrykane-der/ruleset-for-singbox-and-mihomo/raw/refs/heads/master/my_rules/game_domain.yaml
+      url: https://github.com/Harrykane-der/ruleset-for-singbox-and-mihomo/raw/refs/heads/master/my_rules/game_domain.txt
       format: yaml
       behavior: classical
+    game_domain.yaml:
+      type: http
+      url: https://github.com/Harrykane-der/ruleset-for-singbox-and-mihomo/raw/refs/heads/master/my_rules/game_domain.txt
+      format: yaml
+      behavior: domain
 
 - path: output/game_domain.yaml
   format: yaml
