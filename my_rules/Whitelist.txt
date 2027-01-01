@@ -1,4 +1,5 @@
 @@||api-flowercloud.com^$important
+@@/^[a-z]\d+-reading-videocdn\.qznovelvod\.com$/$important
 @@||panel.meslcloud.com^$important
 @@||huarun.win^$important
 @@||cdn-thumb.fds.api.xiaomi.com^$important
