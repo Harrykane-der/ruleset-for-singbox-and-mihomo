@@ -1,0 +1,15 @@
+payload:
+- +.dualstack.awsglobalaccelerator.com
+- +.bc.googleusercontent.com
+- +.people.aws.dev
+- +.konaminet.jp
+- +.cloudfront.net
+- +.efootballhub.net
+- +.konami.net
+- +.pesdb.net
+- +.elb.*.amazonaws.com
+- +.konami.*
+- +.konami.*.*
+- +.konami.*.*.*
+- +.konami.*.*.*.*
+- ^[a-zA-Z0-9-]+\.elb\.[a-zA-Z0-9.-]+\.amazonaws\.com$

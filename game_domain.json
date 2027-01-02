@@ -1,0 +1,28 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain_suffix": [
+        "bc.googleusercontent.com",
+        "cloudfront.net",
+        "dualstack.awsglobalaccelerator.com",
+        "efootballhub.net",
+        "konami.net",
+        "konaminet.jp",
+        "people.aws.dev",
+        "pesdb.net"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "konami"
+      ]
+    },
+    {
+      "domain_regex": [
+        "(^|\\.)elb\\..*\\.amazonaws\\.com$",
+        "^[a-zA-Z0-9-]+\\.elb\\.[a-zA-Z0-9.-]+\\.amazonaws\\.com$"
+      ]
+    }
+  ]
+}
